@@ -3,64 +3,83 @@
   "WorkspaceRootPath": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7B1358D6-90B4-4112-A7E6-B22227366690}|VisitorManagementSystem\\VisitorManagementSystem.csproj|c:\\users\\user\\onedrive\\desktop\\visualstudiofolder\\vsporjects\\marina watanya system\\visitormanagementsystem\\visitormanagementsystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7B1358D6-90B4-4112-A7E6-B22227366690}|VisitorManagementSystem\\VisitorManagementSystem.csproj|solutionrelative:visitormanagementsystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{308A7D99-A5E0-EA30-DA48-B3351F47FD79}|VisitorManagementSystem\\VisitorManagementSystem.csproj|c:\\users\\user\\onedrive\\desktop\\visualstudiofolder\\vsporjects\\marina watanya system\\visitormanagementsystem\\visitormanagementsystem\\controllers\\visitorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{308A7D99-A5E0-EA30-DA48-B3351F47FD79}|VisitorManagementSystem\\VisitorManagementSystem.csproj|solutionrelative:visitormanagementsystem\\controllers\\visitorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7B1358D6-90B4-4112-A7E6-B22227366690}|VisitorManagementSystem\\VisitorManagementSystem.csproj|c:\\users\\user\\onedrive\\desktop\\visualstudiofolder\\vsporjects\\marina watanya system\\visitormanagementsystem\\visitormanagementsystem\\controllers\\visitorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7B1358D6-90B4-4112-A7E6-B22227366690}|VisitorManagementSystem\\VisitorManagementSystem.csproj|solutionrelative:visitormanagementsystem\\controllers\\visitorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{308A7D99-A5E0-EA30-DA48-B3351F47FD79}|VisitorManagementSystem\\VisitorManagementSystem.csproj|c:\\users\\user\\onedrive\\desktop\\visualstudiofolder\\vsporjects\\marina watanya system\\visitormanagementsystem\\visitormanagementsystem\\models\\visitor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{308A7D99-A5E0-EA30-DA48-B3351F47FD79}|VisitorManagementSystem\\VisitorManagementSystem.csproj|solutionrelative:visitormanagementsystem\\models\\visitor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7B1358D6-90B4-4112-A7E6-B22227366690}|VisitorManagementSystem\\VisitorManagementSystem.csproj|c:\\users\\user\\onedrive\\desktop\\visualstudiofolder\\vsporjects\\marina watanya system\\visitormanagementsystem\\visitormanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7B1358D6-90B4-4112-A7E6-B22227366690}|VisitorManagementSystem\\VisitorManagementSystem.csproj|solutionrelative:visitormanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{308A7D99-A5E0-EA30-DA48-B3351F47FD79}|VisitorManagementSystem\\VisitorManagementSystem.csproj|c:\\users\\user\\onedrive\\desktop\\visualstudiofolder\\vsporjects\\marina watanya system\\visitormanagementsystem\\visitormanagementsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{308A7D99-A5E0-EA30-DA48-B3351F47FD79}|VisitorManagementSystem\\VisitorManagementSystem.csproj|solutionrelative:visitormanagementsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7B1358D6-90B4-4112-A7E6-B22227366690}|VisitorManagementSystem\\VisitorManagementSystem.csproj|c:\\users\\user\\onedrive\\desktop\\visualstudiofolder\\vsporjects\\marina watanya system\\visitormanagementsystem\\visitormanagementsystem\\hubs\\notificationhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7B1358D6-90B4-4112-A7E6-B22227366690}|VisitorManagementSystem\\VisitorManagementSystem.csproj|solutionrelative:visitormanagementsystem\\hubs\\notificationhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{308A7D99-A5E0-EA30-DA48-B3351F47FD79}|VisitorManagementSystem\\VisitorManagementSystem.csproj|c:\\users\\user\\onedrive\\desktop\\visualstudiofolder\\vsporjects\\marina watanya system\\visitormanagementsystem\\visitormanagementsystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{308A7D99-A5E0-EA30-DA48-B3351F47FD79}|VisitorManagementSystem\\VisitorManagementSystem.csproj|solutionrelative:visitormanagementsystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7B1358D6-90B4-4112-A7E6-B22227366690}|VisitorManagementSystem\\VisitorManagementSystem.csproj|c:\\users\\user\\onedrive\\desktop\\visualstudiofolder\\vsporjects\\marina watanya system\\visitormanagementsystem\\visitormanagementsystem\\views\\visitors\\managerdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7B1358D6-90B4-4112-A7E6-B22227366690}|VisitorManagementSystem\\VisitorManagementSystem.csproj|solutionrelative:visitormanagementsystem\\views\\visitors\\managerdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{308A7D99-A5E0-EA30-DA48-B3351F47FD79}|VisitorManagementSystem\\VisitorManagementSystem.csproj|c:\\users\\user\\onedrive\\desktop\\visualstudiofolder\\vsporjects\\marina watanya system\\visitormanagementsystem\\visitormanagementsystem\\views\\visitors\\report.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{308A7D99-A5E0-EA30-DA48-B3351F47FD79}|VisitorManagementSystem\\VisitorManagementSystem.csproj|solutionrelative:visitormanagementsystem\\views\\visitors\\report.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7B1358D6-90B4-4112-A7E6-B22227366690}|VisitorManagementSystem\\VisitorManagementSystem.csproj|c:\\users\\user\\onedrive\\desktop\\visualstudiofolder\\vsporjects\\marina watanya system\\visitormanagementsystem\\visitormanagementsystem\\views\\visitors\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7B1358D6-90B4-4112-A7E6-B22227366690}|VisitorManagementSystem\\VisitorManagementSystem.csproj|solutionrelative:visitormanagementsystem\\views\\visitors\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{308A7D99-A5E0-EA30-DA48-B3351F47FD79}|VisitorManagementSystem\\VisitorManagementSystem.csproj|c:\\users\\user\\onedrive\\desktop\\visualstudiofolder\\vsporjects\\marina watanya system\\visitormanagementsystem\\visitormanagementsystem\\views\\visitors\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{308A7D99-A5E0-EA30-DA48-B3351F47FD79}|VisitorManagementSystem\\VisitorManagementSystem.csproj|solutionrelative:visitormanagementsystem\\views\\visitors\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7B1358D6-90B4-4112-A7E6-B22227366690}|VisitorManagementSystem\\VisitorManagementSystem.csproj|c:\\users\\user\\onedrive\\desktop\\visualstudiofolder\\vsporjects\\marina watanya system\\visitormanagementsystem\\visitormanagementsystem\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7B1358D6-90B4-4112-A7E6-B22227366690}|VisitorManagementSystem\\VisitorManagementSystem.csproj|solutionrelative:visitormanagementsystem\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{308A7D99-A5E0-EA30-DA48-B3351F47FD79}|VisitorManagementSystem\\VisitorManagementSystem.csproj|c:\\users\\user\\onedrive\\desktop\\visualstudiofolder\\vsporjects\\marina watanya system\\visitormanagementsystem\\visitormanagementsystem\\views\\visitors\\managerdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{308A7D99-A5E0-EA30-DA48-B3351F47FD79}|VisitorManagementSystem\\VisitorManagementSystem.csproj|solutionrelative:visitormanagementsystem\\views\\visitors\\managerdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7B1358D6-90B4-4112-A7E6-B22227366690}|VisitorManagementSystem\\VisitorManagementSystem.csproj|c:\\users\\user\\onedrive\\desktop\\visualstudiofolder\\vsporjects\\marina watanya system\\visitormanagementsystem\\visitormanagementsystem\\views\\visitors\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7B1358D6-90B4-4112-A7E6-B22227366690}|VisitorManagementSystem\\VisitorManagementSystem.csproj|solutionrelative:visitormanagementsystem\\views\\visitors\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{308A7D99-A5E0-EA30-DA48-B3351F47FD79}|VisitorManagementSystem\\VisitorManagementSystem.csproj|c:\\users\\user\\onedrive\\desktop\\visualstudiofolder\\vsporjects\\marina watanya system\\visitormanagementsystem\\visitormanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{308A7D99-A5E0-EA30-DA48-B3351F47FD79}|VisitorManagementSystem\\VisitorManagementSystem.csproj|solutionrelative:visitormanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7B1358D6-90B4-4112-A7E6-B22227366690}|VisitorManagementSystem\\VisitorManagementSystem.csproj|c:\\users\\user\\onedrive\\desktop\\visualstudiofolder\\vsporjects\\marina watanya system\\visitormanagementsystem\\visitormanagementsystem\\models\\visitor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7B1358D6-90B4-4112-A7E6-B22227366690}|VisitorManagementSystem\\VisitorManagementSystem.csproj|solutionrelative:visitormanagementsystem\\models\\visitor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Migrations\\20260614180917_AdjustingColumn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:VisitorManagementSystem\\Migrations\\20260614180917_AdjustingColumn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7B1358D6-90B4-4112-A7E6-B22227366690}|VisitorManagementSystem\\VisitorManagementSystem.csproj|c:\\users\\user\\onedrive\\desktop\\visualstudiofolder\\vsporjects\\marina watanya system\\visitormanagementsystem\\visitormanagementsystem\\models\\visitorstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7B1358D6-90B4-4112-A7E6-B22227366690}|VisitorManagementSystem\\VisitorManagementSystem.csproj|solutionrelative:visitormanagementsystem\\models\\visitorstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Migrations\\20260614180655_AddingSpendingTimeColumn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:VisitorManagementSystem\\Migrations\\20260614180655_AddingSpendingTimeColumn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7B1358D6-90B4-4112-A7E6-B22227366690}|VisitorManagementSystem\\VisitorManagementSystem.csproj|c:\\users\\user\\onedrive\\desktop\\visualstudiofolder\\vsporjects\\marina watanya system\\visitormanagementsystem\\visitormanagementsystem\\models\\contexts\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7B1358D6-90B4-4112-A7E6-B22227366690}|VisitorManagementSystem\\VisitorManagementSystem.csproj|solutionrelative:visitormanagementsystem\\models\\contexts\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{308A7D99-A5E0-EA30-DA48-B3351F47FD79}|VisitorManagementSystem\\VisitorManagementSystem.csproj|c:\\users\\user\\onedrive\\desktop\\visualstudiofolder\\vsporjects\\marina watanya system\\visitormanagementsystem\\visitormanagementsystem\\visitormanagementsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{308A7D99-A5E0-EA30-DA48-B3351F47FD79}|VisitorManagementSystem\\VisitorManagementSystem.csproj|solutionrelative:visitormanagementsystem\\visitormanagementsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7B1358D6-90B4-4112-A7E6-B22227366690}|VisitorManagementSystem\\VisitorManagementSystem.csproj|c:\\users\\user\\onedrive\\desktop\\visualstudiofolder\\vsporjects\\marina watanya system\\visitormanagementsystem\\visitormanagementsystem\\views\\visitors\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7B1358D6-90B4-4112-A7E6-B22227366690}|VisitorManagementSystem\\VisitorManagementSystem.csproj|solutionrelative:visitormanagementsystem\\views\\visitors\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{308A7D99-A5E0-EA30-DA48-B3351F47FD79}|VisitorManagementSystem\\VisitorManagementSystem.csproj|c:\\users\\user\\onedrive\\desktop\\visualstudiofolder\\vsporjects\\marina watanya system\\visitormanagementsystem\\visitormanagementsystem\\views\\visitors\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{308A7D99-A5E0-EA30-DA48-B3351F47FD79}|VisitorManagementSystem\\VisitorManagementSystem.csproj|solutionrelative:visitormanagementsystem\\views\\visitors\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Migrations\\20260614134725_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:VisitorManagementSystem\\Migrations\\20260614134725_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{308A7D99-A5E0-EA30-DA48-B3351F47FD79}|VisitorManagementSystem\\VisitorManagementSystem.csproj|c:\\users\\user\\onedrive\\desktop\\visualstudiofolder\\vsporjects\\marina watanya system\\visitormanagementsystem\\visitormanagementsystem\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{308A7D99-A5E0-EA30-DA48-B3351F47FD79}|VisitorManagementSystem\\VisitorManagementSystem.csproj|solutionrelative:visitormanagementsystem\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7B1358D6-90B4-4112-A7E6-B22227366690}|VisitorManagementSystem\\VisitorManagementSystem.csproj|c:\\users\\user\\onedrive\\desktop\\visualstudiofolder\\vsporjects\\marina watanya system\\visitormanagementsystem\\visitormanagementsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{7B1358D6-90B4-4112-A7E6-B22227366690}|VisitorManagementSystem\\VisitorManagementSystem.csproj|solutionrelative:visitormanagementsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{308A7D99-A5E0-EA30-DA48-B3351F47FD79}|VisitorManagementSystem\\VisitorManagementSystem.csproj|c:\\users\\user\\onedrive\\desktop\\visualstudiofolder\\vsporjects\\marina watanya system\\visitormanagementsystem\\visitormanagementsystem\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{308A7D99-A5E0-EA30-DA48-B3351F47FD79}|VisitorManagementSystem\\VisitorManagementSystem.csproj|solutionrelative:visitormanagementsystem\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7B1358D6-90B4-4112-A7E6-B22227366690}|VisitorManagementSystem\\VisitorManagementSystem.csproj|c:\\users\\user\\onedrive\\desktop\\visualstudiofolder\\vsporjects\\marina watanya system\\visitormanagementsystem\\visitormanagementsystem\\visitormanagementsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{7B1358D6-90B4-4112-A7E6-B22227366690}|VisitorManagementSystem\\VisitorManagementSystem.csproj|solutionrelative:visitormanagementsystem\\visitormanagementsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/VisitorManagementSystemDB/True/SqlTable/dbo.Visitors.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{308A7D99-A5E0-EA30-DA48-B3351F47FD79}|VisitorManagementSystem\\VisitorManagementSystem.csproj|c:\\users\\user\\onedrive\\desktop\\visualstudiofolder\\vsporjects\\marina watanya system\\visitormanagementsystem\\visitormanagementsystem\\hubs\\notificationhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{308A7D99-A5E0-EA30-DA48-B3351F47FD79}|VisitorManagementSystem\\VisitorManagementSystem.csproj|solutionrelative:visitormanagementsystem\\hubs\\notificationhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{308A7D99-A5E0-EA30-DA48-B3351F47FD79}|VisitorManagementSystem\\VisitorManagementSystem.csproj|c:\\users\\user\\onedrive\\desktop\\visualstudiofolder\\vsporjects\\marina watanya system\\visitormanagementsystem\\visitormanagementsystem\\views\\visitors\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{308A7D99-A5E0-EA30-DA48-B3351F47FD79}|VisitorManagementSystem\\VisitorManagementSystem.csproj|solutionrelative:visitormanagementsystem\\views\\visitors\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{308A7D99-A5E0-EA30-DA48-B3351F47FD79}|VisitorManagementSystem\\VisitorManagementSystem.csproj|c:\\users\\user\\onedrive\\desktop\\visualstudiofolder\\vsporjects\\marina watanya system\\visitormanagementsystem\\visitormanagementsystem\\migrations\\20260614134725_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{308A7D99-A5E0-EA30-DA48-B3351F47FD79}|VisitorManagementSystem\\VisitorManagementSystem.csproj|solutionrelative:visitormanagementsystem\\migrations\\20260614134725_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{308A7D99-A5E0-EA30-DA48-B3351F47FD79}|VisitorManagementSystem\\VisitorManagementSystem.csproj|c:\\users\\user\\onedrive\\desktop\\visualstudiofolder\\vsporjects\\marina watanya system\\visitormanagementsystem\\visitormanagementsystem\\models\\contexts\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{308A7D99-A5E0-EA30-DA48-B3351F47FD79}|VisitorManagementSystem\\VisitorManagementSystem.csproj|solutionrelative:visitormanagementsystem\\models\\contexts\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{308A7D99-A5E0-EA30-DA48-B3351F47FD79}|VisitorManagementSystem\\VisitorManagementSystem.csproj|c:\\users\\user\\onedrive\\desktop\\visualstudiofolder\\vsporjects\\marina watanya system\\visitormanagementsystem\\visitormanagementsystem\\models\\visitorstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{308A7D99-A5E0-EA30-DA48-B3351F47FD79}|VisitorManagementSystem\\VisitorManagementSystem.csproj|solutionrelative:visitormanagementsystem\\models\\visitorstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -75,27 +94,105 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "VisitorManagementSystem\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "VisitorManagementSystem\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAB4AAAAAAAAAAAAAACUAAAAKAAAAAAAAAA==",
+              "Title": "VisitorsController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Controllers\\VisitorsController.cs",
+              "RelativeDocumentMoniker": "VisitorManagementSystem\\Controllers\\VisitorsController.cs",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Controllers\\VisitorsController.cs",
+              "RelativeToolTip": "VisitorManagementSystem\\Controllers\\VisitorsController.cs",
+              "ViewState": "AgIAAK4AAAAAAAAAAAAAAL0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T13:52:47.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ManagerDashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Views\\Visitors\\ManagerDashboard.cshtml",
+              "RelativeDocumentMoniker": "VisitorManagementSystem\\Views\\Visitors\\ManagerDashboard.cshtml",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Views\\Visitors\\ManagerDashboard.cshtml",
+              "RelativeToolTip": "VisitorManagementSystem\\Views\\Visitors\\ManagerDashboard.cshtml",
+              "ViewState": "AgIAAHUBAAAAAAAAAAAlwIUBAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-14T15:00:54.559Z",
+              "WhenOpened": "2026-06-14T14:08:28.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "VisitorManagementSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Program.cs",
+              "RelativeToolTip": "VisitorManagementSystem\\Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T13:40:49.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "VisitorManagementSystem\\appsettings.json",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\appsettings.json",
+              "RelativeToolTip": "VisitorManagementSystem\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-14T13:39:26.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Visitor.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Models\\Visitor.cs",
+              "RelativeDocumentMoniker": "VisitorManagementSystem\\Models\\Visitor.cs",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Models\\Visitor.cs",
+              "RelativeToolTip": "VisitorManagementSystem\\Models\\Visitor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T13:32:00.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20260614180655_AddingSpendingTimeColumn.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Migrations\\20260614180655_AddingSpendingTimeColumn.cs",
+              "RelativeDocumentMoniker": "VisitorManagementSystem\\Migrations\\20260614180655_AddingSpendingTimeColumn.cs",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Migrations\\20260614180655_AddingSpendingTimeColumn.cs",
+              "RelativeToolTip": "VisitorManagementSystem\\Migrations\\20260614180655_AddingSpendingTimeColumn.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T18:06:55.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Report.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Views\\Visitors\\Report.cshtml",
+              "RelativeDocumentMoniker": "VisitorManagementSystem\\Views\\Visitors\\Report.cshtml",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Views\\Visitors\\Report.cshtml",
+              "RelativeToolTip": "VisitorManagementSystem\\Views\\Visitors\\Report.cshtml",
+              "ViewState": "AgIAAN4BAAAAAAAAAAAQwOIBAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-14T18:46:28.126Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "NotificationHub.cs",
-              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Hubs\\NotificationHub.cs",
-              "RelativeDocumentMoniker": "VisitorManagementSystem\\Hubs\\NotificationHub.cs",
-              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Hubs\\NotificationHub.cs",
-              "RelativeToolTip": "VisitorManagementSystem\\Hubs\\NotificationHub.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-14T14:52:56.851Z",
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "VisitorManagementSystem\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "VisitorManagementSystem\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAAAG0AAABoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-14T15:00:54.559Z",
               "EditorCaption": ""
             },
             {
@@ -106,14 +203,66 @@
               "RelativeDocumentMoniker": "VisitorManagementSystem\\Views\\Visitors\\Index.cshtml",
               "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Views\\Visitors\\Index.cshtml",
               "RelativeToolTip": "VisitorManagementSystem\\Views\\Visitors\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
+              "ViewState": "AgIAABwBAAAAAAAAAAAQwC0BAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-06-14T14:16:35.262Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 8,
+              "Title": "20260614180917_AdjustingColumn.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Migrations\\20260614180917_AdjustingColumn.cs",
+              "RelativeDocumentMoniker": "VisitorManagementSystem\\Migrations\\20260614180917_AdjustingColumn.cs",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Migrations\\20260614180917_AdjustingColumn.cs",
+              "RelativeToolTip": "VisitorManagementSystem\\Migrations\\20260614180917_AdjustingColumn.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T18:09:17.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Views\\Visitors\\Create.cshtml",
+              "RelativeDocumentMoniker": "VisitorManagementSystem\\Views\\Visitors\\Create.cshtml",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Views\\Visitors\\Create.cshtml",
+              "RelativeToolTip": "VisitorManagementSystem\\Views\\Visitors\\Create.cshtml",
+              "ViewState": "AgIAAMUAAAAAAAAAAAAQwNYAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-14T13:55:07.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "VisitorManagementSystem.csproj",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\VisitorManagementSystem.csproj",
+              "RelativeDocumentMoniker": "VisitorManagementSystem\\VisitorManagementSystem.csproj",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\VisitorManagementSystem.csproj",
+              "RelativeToolTip": "VisitorManagementSystem\\VisitorManagementSystem.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-14T13:35:35.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "VisitorManagementSystem\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "VisitorManagementSystem\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAAwJwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-06-14T15:29:13.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
               "Title": "_ViewImports.cshtml",
               "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Views\\_ViewImports.cshtml",
               "RelativeDocumentMoniker": "VisitorManagementSystem\\Views\\_ViewImports.cshtml",
@@ -126,72 +275,43 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "ManagerDashboard.cshtml",
-              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Views\\Visitors\\ManagerDashboard.cshtml",
-              "RelativeDocumentMoniker": "VisitorManagementSystem\\Views\\Visitors\\ManagerDashboard.cshtml",
-              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Views\\Visitors\\ManagerDashboard.cshtml",
-              "RelativeToolTip": "VisitorManagementSystem\\Views\\Visitors\\ManagerDashboard.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-14T14:08:28.142Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "VisitorsController.cs",
-              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Controllers\\VisitorsController.cs",
-              "RelativeDocumentMoniker": "VisitorManagementSystem\\Controllers\\VisitorsController.cs",
-              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Controllers\\VisitorsController.cs",
-              "RelativeToolTip": "VisitorManagementSystem\\Controllers\\VisitorsController.cs",
-              "ViewState": "AgIAALoAAAAAAAAAAAAiwNEAAABIAAAAAAAAAA==",
+              "DocumentIndex": 15,
+              "Title": "NotificationHub.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Hubs\\NotificationHub.cs",
+              "RelativeDocumentMoniker": "VisitorManagementSystem\\Hubs\\NotificationHub.cs",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Hubs\\NotificationHub.cs",
+              "RelativeToolTip": "VisitorManagementSystem\\Hubs\\NotificationHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-14T13:52:47.557Z",
+              "WhenOpened": "2026-06-14T14:52:56.851Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "Create.cshtml",
-              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Views\\Visitors\\Create.cshtml",
-              "RelativeDocumentMoniker": "VisitorManagementSystem\\Views\\Visitors\\Create.cshtml",
-              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Views\\Visitors\\Create.cshtml",
-              "RelativeToolTip": "VisitorManagementSystem\\Views\\Visitors\\Create.cshtml",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAABgAAAALAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-14T13:55:07.984Z",
+              "DocumentIndex": 14,
+              "Title": "dbo.Visitors [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/VisitorManagementSystemDB/True/SqlTable/dbo.Visitors.sql",
+              "ToolTip": "dbo.Visitors [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-06-14T15:55:57.42Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Program.cs",
-              "RelativeDocumentMoniker": "VisitorManagementSystem\\Program.cs",
-              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Program.cs",
-              "RelativeToolTip": "VisitorManagementSystem\\Program.cs",
-              "ViewState": "AgIAABYAAAAAAAAAAAAAACgAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-14T13:40:49.325Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 16,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Views\\Visitors\\Edit.cshtml",
               "RelativeDocumentMoniker": "VisitorManagementSystem\\Views\\Visitors\\Edit.cshtml",
               "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Views\\Visitors\\Edit.cshtml",
               "RelativeToolTip": "VisitorManagementSystem\\Views\\Visitors\\Edit.cshtml",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAABkAAAALAAAAAAAAAA==",
+              "ViewState": "AgIAAAwAAAAAAAAAAIBJwBkAAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-06-14T14:02:15.783Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 17,
               "Title": "20260614134725_Initial.cs",
               "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Migrations\\20260614134725_Initial.cs",
               "RelativeDocumentMoniker": "VisitorManagementSystem\\Migrations\\20260614134725_Initial.cs",
@@ -204,7 +324,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 18,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Models\\Contexts\\AppDbContext.cs",
               "RelativeDocumentMoniker": "VisitorManagementSystem\\Models\\Contexts\\AppDbContext.cs",
@@ -217,7 +337,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 19,
               "Title": "VisitorStatus.cs",
               "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Models\\VisitorStatus.cs",
               "RelativeDocumentMoniker": "VisitorManagementSystem\\Models\\VisitorStatus.cs",
@@ -226,45 +346,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-14T13:33:44.751Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Visitor.cs",
-              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Models\\Visitor.cs",
-              "RelativeDocumentMoniker": "VisitorManagementSystem\\Models\\Visitor.cs",
-              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\Models\\Visitor.cs",
-              "RelativeToolTip": "VisitorManagementSystem\\Models\\Visitor.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-14T13:32:00.145Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\appsettings.json",
-              "RelativeDocumentMoniker": "VisitorManagementSystem\\appsettings.json",
-              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\appsettings.json",
-              "RelativeToolTip": "VisitorManagementSystem\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-06-14T13:39:26.74Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "VisitorManagementSystem",
-              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\VisitorManagementSystem.csproj",
-              "RelativeDocumentMoniker": "VisitorManagementSystem\\VisitorManagementSystem.csproj",
-              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\VisualStudioFolder\\vsPorjects\\Marina Watanya System\\VisitorManagementSystem\\VisitorManagementSystem\\VisitorManagementSystem.csproj",
-              "RelativeToolTip": "VisitorManagementSystem\\VisitorManagementSystem.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-06-14T13:35:35.109Z",
               "EditorCaption": ""
             }
           ]

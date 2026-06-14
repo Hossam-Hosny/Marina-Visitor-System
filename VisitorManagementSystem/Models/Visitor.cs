@@ -7,4 +7,5 @@ public class Visitor
     public string? Purpose { get; set; }
     public DateTime ArrivalTime { get; set; } = DateTime.UtcNow;
     public VisitorStatus Status { get; set; } = VisitorStatus.Waiting;
+    public DateTime? CallTime { get; set; }
 }

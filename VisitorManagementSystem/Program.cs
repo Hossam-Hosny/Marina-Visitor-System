@@ -36,7 +36,7 @@ app.MapStaticAssets();
 
 app.MapControllerRoute(
     name: "default",
-    pattern: "{controller=Home}/{action=Index}/{id?}")
+    pattern: "{controller=Visitors}/{action=Index}/{id?}")
     .WithStaticAssets();
 app.MapHub<NotificationHub>("/notificationHub");
 

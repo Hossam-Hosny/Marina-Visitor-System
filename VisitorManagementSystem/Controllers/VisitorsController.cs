@@ -70,7 +70,7 @@ namespace VisitorManagementSystem.Controllers
                 await _context.SaveChangesAsync();
 
                 await _hubContext.Clients.All.SendAsync("ReceiveNotification", $"New visitor: {visitor.Name} has arrived.");
-                return RedirectToAction(nameof(Index));
+                return RedirectToAction("Index");
             }
             return View(visitor);
         }
@@ -187,6 +187,7 @@ namespace VisitorManagementSystem.Controllers
                 return NotFound();
 
             visitor.Status = VisitorStatus.Called;
+            visitor.CallTime = DateTime.Now;
 
             await _context.SaveChangesAsync();
 
@@ -212,7 +213,12 @@ namespace VisitorManagementSystem.Controllers
             return RedirectToAction(nameof(ManagerDashboard));
         }
 
+        [HttpGet]
+        public async Task<IActionResult> Report()
+        {
+            var visitors = await _context.Visitors.ToListAsync();
 
-
+            return View(visitors);
+        }
     }
 }

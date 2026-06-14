@@ -61,6 +61,7 @@ wwwroot\lib\jquery\dist\jquery.slim.js
 wwwroot\lib\jquery\dist\jquery.slim.min.js
 wwwroot\lib\jquery\dist\jquery.slim.min.map
 wwwroot\lib\jquery\LICENSE.txt
+C:\Users\USER\OneDrive\Desktop\VisualStudioFolder\vsPorjects\Marina Watanya System\VisitorManagementSystem\VisitorManagementSystem\wwwroot\lib\jquery\LICENSE.txt
 C:\Users\USER\OneDrive\Desktop\VisualStudioFolder\vsPorjects\Marina Watanya System\VisitorManagementSystem\VisitorManagementSystem\wwwroot\css\site.css
 C:\Users\USER\OneDrive\Desktop\VisualStudioFolder\vsPorjects\Marina Watanya System\VisitorManagementSystem\VisitorManagementSystem\wwwroot\favicon.ico
 C:\Users\USER\OneDrive\Desktop\VisualStudioFolder\vsPorjects\Marina Watanya System\VisitorManagementSystem\VisitorManagementSystem\wwwroot\js\site.js
@@ -122,4 +123,3 @@ C:\Users\USER\OneDrive\Desktop\VisualStudioFolder\vsPorjects\Marina Watanya Syst
 C:\Users\USER\OneDrive\Desktop\VisualStudioFolder\vsPorjects\Marina Watanya System\VisitorManagementSystem\VisitorManagementSystem\wwwroot\lib\jquery\dist\jquery.slim.js
 C:\Users\USER\OneDrive\Desktop\VisualStudioFolder\vsPorjects\Marina Watanya System\VisitorManagementSystem\VisitorManagementSystem\wwwroot\lib\jquery\dist\jquery.slim.min.js
 C:\Users\USER\OneDrive\Desktop\VisualStudioFolder\vsPorjects\Marina Watanya System\VisitorManagementSystem\VisitorManagementSystem\wwwroot\lib\jquery\dist\jquery.slim.min.map
-C:\Users\USER\OneDrive\Desktop\VisualStudioFolder\vsPorjects\Marina Watanya System\VisitorManagementSystem\VisitorManagementSystem\wwwroot\lib\jquery\LICENSE.txt

@@ -2,70 +2,304 @@
 @model IEnumerable<VisitorManagementSystem.Models.Visitor>
 
 @{
-    ViewData["Title"] = "Index";
+    ViewData["Title"] = "Visitor Management";
+    
+    // Helper function for time ago
+    string GetTimeAgo(DateTime arrivalTime)
+    {
+        var timeDifference = DateTime.Now - arrivalTime;
+        
+        if (timeDifference.TotalMinutes < 1)
+            return "Just now";
+        if (timeDifference.TotalMinutes < 60)
+            return $"{(int)timeDifference.TotalMinutes} min ago";
+        if (timeDifference.TotalHours < 24)
+            return $"{(int)timeDifference.TotalHours} hour{(timeDifference.TotalHours >= 2 ? "s" : "")} ago";
+        
+        return arrivalTime.ToString("hh:mm tt");
+    }
 }
 
-<h1>Index</h1>
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-<p>
-    <a asp-action="Create">Create New</a>
-</p>
-<div class="mb-3">
-    <span class="badge bg-warning text-dark">
-        Waiting: @Model.Count(v => v.Status == VisitorStatus.Waiting)
-    </span>
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            background: linear-gradient(135deg, #1a103c 0%, #2d1b4e 100%);
+            min-height: 100vh;
+        }
 
-    <span class="badge bg-primary">
-        Called: @Model.Count(v => v.Status == VisitorStatus.Called)
-    </span>
-</div>
+        /* Page Header */
+        .page-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 32px;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
 
-<table class="table">
-    <thead>
-        <tr>
-            <th>
-                @Html.DisplayNameFor(model => model.Name)
-            </th>
-            <th>
-                @Html.DisplayNameFor(model => model.Purpose)
-            </th>
-            <th>
-                @Html.DisplayNameFor(model => model.ArrivalTime)
-            </th>
-            <th>
-                @Html.DisplayNameFor(model => model.Status)
-            </th>
+        .page-header h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #c4b5fd 0%, #a78bfa 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        /* Create Button */
+        .btn-create {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            color: white;
+            padding: 10px 24px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .btn-create:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(16, 185, 129, 0.4);
+            color: white;
+        }
+
+        /* Stats Badges */
+        .stats-container {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 32px;
+            flex-wrap: wrap;
+        }
+
+        .stat-badge {
+            padding: 12px 24px;
+            border-radius: 16px;
+            font-weight: 600;
+            font-size: 1rem;
+            backdrop-filter: blur(10px);
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .stat-badge.waiting {
+            background: rgba(251, 191, 36, 0.2);
+            border: 1px solid rgba(251, 191, 36, 0.3);
+            color: #fcd34d;
+        }
+
+        .stat-badge.called {
+            background: rgba(59, 130, 246, 0.2);
+            border: 1px solid rgba(59, 130, 246, 0.3);
+            color: #60a5fa;
+        }
+
+        /* Table Container */
+        .table-container {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(10px);
+            border-radius: 24px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            overflow-x: auto;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+        }
+
+        .modern-table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 600px;
+        }
+
+        .modern-table thead {
+            background: rgba(255, 255, 255, 0.05);
+            border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .modern-table th {
+            padding: 16px 20px;
+            text-align: left;
+            font-weight: 600;
+            color: #c4b5fd;
+            font-size: 0.875rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .modern-table td {
+            padding: 16px 20px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            color: #e5e7eb;
+        }
+
+        .modern-table tbody tr {
+            transition: background 0.2s;
+        }
+
+        .modern-table tbody tr:hover {
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        .modern-table td strong {
+            color: white;
+        }
+
+        /* Status Badges */
+        .status-badge {
+            display: inline-block;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .status-badge.waiting {
+            background: rgba(251, 191, 36, 0.2);
+            color: #fcd34d;
+            border: 1px solid rgba(251, 191, 36, 0.3);
+        }
+
+        .status-badge.called {
+            background: rgba(59, 130, 246, 0.2);
+            color: #60a5fa;
+            border: 1px solid rgba(59, 130, 246, 0.3);
+            animation: glow 2s infinite;
+        }
+
+        @@keyframes glow {
+            0%, 100% {
+                box-shadow: 0 0 0 0 rgba(59, 130, 246, 0.4);
+            }
+            50% {
+                box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.2);
+            }
+        }
+
+        /* Empty State */
+        .empty-state {
+            text-align: center;
+            padding: 48px;
+            color: #9ca3af;
+            font-size: 1rem;
+        }
+
+        /* Time styling */
+        .time-ago {
+            color: #a78bfa;
+            font-size: 0.875rem;
+        }
+
+        /* Responsive */
+        @@media (max-width: 768px) {
+            .page-header h1 {
+                font-size: 1.5rem;
+            }
             
-        </tr>
-    </thead>
-    <tbody>
-@foreach (var item in Model) {
-        <tr>
-            <td>
-                @Html.DisplayFor(modelItem => item.Name)
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.Purpose)
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.ArrivalTime)
-            </td>
-                <td>
-                    @if (item.Status == VisitorStatus.Waiting)
+            .btn-create {
+                padding: 8px 16px;
+                font-size: 0.875rem;
+            }
+            
+            .modern-table th,
+            .modern-table td {
+                padding: 12px;
+                font-size: 0.85rem;
+            }
+            
+            .stat-badge {
+                padding: 8px 16px;
+                font-size: 0.875rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="dashboard-container" style="max-width: 1400px; margin: 0 auto; padding: 20px;">
+        <!-- Header -->
+        <div class="page-header">
+            <h1>📋 Visitor Management</h1>
+            <a asp-action="Create" class="btn-create">
+                ➕ Create New Visitor
+            </a>
+        </div>
+
+        <!-- Stats Badges -->
+        <div class="stats-container">
+            <div class="stat-badge waiting">
+                ⏳ Waiting: @Model.Count(v => v.Status == VisitorStatus.Waiting)
+            </div>
+            <div class="stat-badge called">
+                📞 Called: @Model.Count(v => v.Status == VisitorStatus.Called)
+            </div>
+        </div>
+
+        <!-- Table -->
+        <div class="table-container">
+            <table class="modern-table">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Purpose</th>
+                        <th>Arrival Time</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (Model.Any())
                     {
-                        <span class="badge bg-warning text-dark">
-                            Waiting
-                        </span>
+                        @foreach (var item in Model)
+                        {
+                            <tr>
+                                <td><strong>@item.Name</strong> </td>
+                                <td>@item.Purpose </td>
+                                <td>
+                                    <span class="time-ago">🕐 @GetTimeAgo(item.ArrivalTime)</span>
+                                 </td>
+                                <td>
+                                    @if (item.Status == VisitorStatus.Waiting)
+                                    {
+                                        <span class="status-badge waiting">
+                                            ⏳ Waiting
+                                        </span>
+                                    }
+                                    else if (item.Status == VisitorStatus.Called)
+                                    {
+                                        <span class="status-badge called">
+                                            📞 Send to Manager
+                                        </span>
+                                    }
+                                 </td>
+                            </tr>
+                        }
                     }
-                    else if (item.Status == VisitorStatus.Called)
+                    else
                     {
-                        <span class="badge bg-primary">
-                            Send to Manager
-                        </span>
+                        <tr>
+                            <td colspan="4" class="empty-state">
+                                ✨ No visitors found. Click "Create New Visitor" to get started!
+                            </td>
+                        </tr>
                     }
-                </td>
-           
-        </tr>
-}
-    </tbody>
-</table>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+
+
+
+</body>
+</html>
