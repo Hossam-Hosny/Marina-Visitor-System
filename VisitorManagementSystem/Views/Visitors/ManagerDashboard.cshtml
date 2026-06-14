@@ -1,0 +1,105 @@
+﻿@using VisitorManagementSystem.Models
+@model IEnumerable<VisitorManagementSystem.Models.Visitor>
+
+
+@{
+    var currentVisitor = Model.FirstOrDefault(v => v.Status == VisitorStatus.Called);
+
+    var waitingVisitors = Model
+        .Where(v => v.Status == VisitorStatus.Waiting)
+        .ToList();
+}
+
+
+
+
+<h2>Manager Dashboard</h2>
+
+<div class="card mb-4">
+    <div class="card-header">
+        <strong>Now Serving</strong>
+    </div>
+
+    <div class="card-body">
+        @if (currentVisitor != null)
+        {
+            <h3>@currentVisitor.Name</h3>
+            <p>@currentVisitor.Purpose</p>
+        }
+        else
+        {
+            <p>No visitor is currently with the manager.</p>
+        }
+    </div>
+</div>
+
+
+<div class="card mb-4">
+    <div class="card-header">
+        <strong>Waiting Queue</strong>
+    </div>
+
+    <div class="card-body">
+        @if (waitingVisitors.Any())
+        {
+            <ol>
+                @foreach (var visitor in waitingVisitors)
+                {
+                    <li>
+                        @visitor.Name
+                        (@visitor.Purpose)
+                    </li>
+                }
+            </ol>
+        }
+        else
+        {
+            <p>No visitors waiting.</p>
+        }
+    </div>
+</div>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Purpose</th>
+            <th>Arrival Time</th>
+            <th>Status</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var visitor in Model)
+        {
+            <tr>
+                <td>@visitor.Name</td>
+                <td>@visitor.Purpose</td>
+                <td>@visitor.ArrivalTime.ToString("hh:mm tt")</td>
+                <td>@visitor.Status</td>
+                <td>
+                    @if (visitor.Status == VisitorStatus.Waiting)
+                    {
+                        <form asp-action="CallVisitor" method="post" style="display:inline;">
+                            <input type="hidden" name="id" value="@visitor.Id" />
+                            <button type="submit" class="btn btn-primary">
+                                Call
+                            </button>
+                        </form>
+                    }
+
+                    @if (visitor.Status == VisitorStatus.Called)
+                    {
+                        <form asp-action="CompleteVisitor" method="post" style="display:inline;">
+                            <input type="hidden" name="id" value="@visitor.Id" />
+                            <button type="submit" class="btn btn-success">
+                                Complete
+                            </button>
+                        </form>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

@@ -1,0 +1,71 @@
+﻿@using VisitorManagementSystem.Models
+@model IEnumerable<VisitorManagementSystem.Models.Visitor>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<div class="mb-3">
+    <span class="badge bg-warning text-dark">
+        Waiting: @Model.Count(v => v.Status == VisitorStatus.Waiting)
+    </span>
+
+    <span class="badge bg-primary">
+        Called: @Model.Count(v => v.Status == VisitorStatus.Called)
+    </span>
+</div>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Name)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Purpose)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ArrivalTime)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Status)
+            </th>
+            
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.Name)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Purpose)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ArrivalTime)
+            </td>
+                <td>
+                    @if (item.Status == VisitorStatus.Waiting)
+                    {
+                        <span class="badge bg-warning text-dark">
+                            Waiting
+                        </span>
+                    }
+                    else if (item.Status == VisitorStatus.Called)
+                    {
+                        <span class="badge bg-primary">
+                            Send to Manager
+                        </span>
+                    }
+                </td>
+           
+        </tr>
+}
+    </tbody>
+</table>
